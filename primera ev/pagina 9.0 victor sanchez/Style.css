@@ -1,0 +1,41 @@
+th, td,table{
+
+   margin-left:40%;
+    text-align: center;
+    border: 1px solid;
+    border-color: gray;
+    border-style: double; 
+    width: 145px;
+    margin:  auto;
+}
+
+.cabecera{
+    position: relative;
+font-size: 10px;
+background-color: rgb(201, 48, 48);  
+margin: 20px; 
+color: white;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+} 
+
+header{
+    color: #990000;
+    text-align: center;
+    font-size: 50px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.columna{
+background-color: rgb(183, 184, 185);
+}
+.imagenes{
+    width: 60px;
+}
+
+.azul{
+color: blue;
+border-color: blue;
+}
+

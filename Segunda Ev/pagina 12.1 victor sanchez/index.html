@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Preferencias</title>
+</head>
+
+<body>
+    <form name="miformulario" action="lenguajedemarcasMio@iescomercio.com" method="post" enctype="text/plain">
+        <h1 class="nombre">Recogida de información</h1>
+        <fieldset>
+            <legend>Datos personales</legend>
+            Nombre: <input name="nombre" type="text" placeholder="Nombre empresa" class="color"/> <br /><br>
+            Comentarios: <input name="mensaje" type="text" placeholder="Dirección particular" class="color"></textarea> <br /><br>
+            Telefono: <input name="mensaje" type="text" placeholder="Móvil" class="color"></textarea> <br />
+        </fieldset>
+
+        <fieldset class="deportes">
+            <legend class="legend">Deportes: Fútbol</legend>
+            
+                <div class="flota">
+                <label for="letrita">Elige un equipo:</label><br><br>
+                <select>
+                    <option value="R.Madrid">R.Madrid</option>
+                    <option value="Barcelona">Barcelona</option>
+                    <option value="Zaragoza">Zaragoza</option>
+                </select>
+            </div>
+            <div class="flota1">
+                <p class="letrita"> Elije a un jugador:</p> <br>
+                <input type="radio" name="POO" value="POO" /> Programación <br />
+                <input type="radio" name="LM" value="LM" /> lenguaje de marcas <br />
+                <input type="radio" name="BD" value="BD" /> Base de datos <br />
+            </div>
+            <div class="flotadoor">
+                <p class="letrita"> Otras aficiones:</p> <br>
+                <input type="checkbox" name="Música" value="Música" /> Música <br />
+                <input type="checkbox" name="Lectura" value="Lectura" />Lectura<br />
+                <input type="checkbox" name="VideoJuegos" value="VideoJuegos" />VideoJuegos<br />
+            </div>
+   
+            
+        </fieldset>
+        <div class="labutonera">
+            <br> <input type="submit" value="Confirmar" />
+            <input type="reset" value="Anular" />
+        </div>
+        
+    </form>
+</body>
+
+</html>
+

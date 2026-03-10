@@ -1,0 +1,12 @@
+.principal{
+    display: flex;  
+}
+.secundario{
+   width: 30%
+}
+.encima{
+opacity: 0.5;
+}
+.encima:hover{
+    opacity: 1;
+}

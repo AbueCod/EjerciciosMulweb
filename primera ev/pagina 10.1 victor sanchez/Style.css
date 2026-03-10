@@ -1,0 +1,77 @@
+@font-face {
+    font-family: Tipo titulos;
+    src: url(bybsy-regular-webfont.ttf);
+}
+
+@font-face {
+    font-family: Comfortoaa;
+    src: url(Comfortaa-Regular.ttf);
+}
+
+p {
+
+    font-family: Comfortoaa;
+    font-size: 100%;
+    word-spacing: 30px;
+    /*ejercicio4*/
+    text-align: justify;
+    text-indent: 3px;
+    color: rgb(40, 40, 211);
+    /*ejercicio6*/
+}
+
+h1 {
+    /*font-family: este es del ejercicio 1*/
+    font-family: Tipo titulos;
+    font-family: versa;
+    word-spacing: 30px;
+    /*ejercicio5*/
+    /*text-decoration: overline underline; ejercicio5*/
+    /* text-shadow: 0px 0px 6px red; ejercicio5*/
+    color: black;
+    /*ejercicio6*/
+    cursor: pointer;
+    /*font-size: 150px; este es del ejercicio 1*/
+    font-size: 300%;
+    background-image: url(fondo.png);
+    /*ejercicio 6 fondo de h1*/
+}
+
+/*font-size del ejercicio 2*/
+.primero {
+
+    font-size: 110%;
+    /*negrita del ejercicio 3*/
+    font-weight: bold;
+
+}
+
+.segundo {
+    font-size: 90%;
+    opacity: 0.7;
+}
+
+.cursiva {
+    font-style: italic;
+}
+
+.back {
+    /* ejercicio 6 */
+    position: absolute;
+    /* ejercicio 6 */
+    top: 15%;
+    /* ejercicio 6 */
+    left: 40%;
+    /* ejercicio 6 */
+    width: 150px;
+    /* ejercicio 6 */
+    height: auto;
+    /* ejercicio 6 */
+    opacity: 0.6;
+    /* ejercicio 6 */
+}
+
+.fondoo {
+    background-color: yellow;
+
+}

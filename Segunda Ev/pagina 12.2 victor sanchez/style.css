@@ -1,0 +1,66 @@
+legend {
+
+    font-size: 1.50em;
+    color: blue;
+    font-weight: bold;
+
+}
+
+.legend{
+    position: relative;
+}
+
+h1 {
+    color: blue;
+    font-family: Segoe Print;
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+.coso {
+    position: relative;
+    left: 30%
+}
+
+.flota {
+    
+    position: absolute;
+    left: 5%;
+}
+
+.flota1 {
+    left: 33%;    
+    position: absolute;
+    border: 1px black solid ;
+ border-radius: 10%;
+}
+
+.flotadoor{
+    left: 66%;    
+    border: 1px black solid ;
+    border-radius: 10%;
+    width:16%;
+    position: relative;
+}
+
+.letrita {
+    font-style: italic;
+}
+
+.labutonera {
+    text-align: center;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgba(175, 216, 229)
+}
+fieldset{
+    background-color: rgba(255, 255, 241);
+}
+.color{
+    background-color: yellow;
+}
+.deportes{
+ 
+}

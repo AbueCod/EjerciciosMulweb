@@ -1,0 +1,79 @@
+.encabezado{
+    background-color:rgb(241, 149, 63);
+    border: 2px solid green;
+    color:brown;
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size:12px;
+    font-weight: bold;
+}
+.marco{
+    margin-top:20px;
+    border: 1px solid black;
+    padding:5px;
+    float: left;
+    margin-right:10px;
+    width:50vw;
+    height: 50vh;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.imagen{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+.nombres{
+    font-style: italic;
+    color:rgb(106, 204, 65);
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    text-align: justify;
+}
+.tenistas{
+    font-style: italic;
+    color:rgb(106, 204, 65);
+}
+.tenistas:hover{
+    color:rgb(0, 135, 224);
+    cursor:pointer;
+}
+td,table{
+    text-align: center;
+    border: double;
+       border: 1px solid;
+
+}
+th{
+      text-align: center;
+    border: double;
+background-color: rgb(84, 220, 238);
+color: blue;
+border-color: black;
+   border: 1px solid;
+
+}
+table {
+    /*
+    Esto alinea al centro
+    */
+    margin: auto;
+    text-align: center;
+
+}
+img{
+    width: 30%;
+}
+.colorColumna{
+
+    background-color: rgb(164, 166, 168);
+}
+.col{
+    color: brown;
+    text-align: center;
+    font-size: 300%;
+    font-family:v;
+}

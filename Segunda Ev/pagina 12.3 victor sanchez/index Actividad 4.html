@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <script>
+     function colorear(elemento, color) {
+  elemento.style.backgroundColor = color;
+}
+function nomascolorquenomegustaelamarillo(elemento) {
+  elemento.style.backgroundColor = "white";
+}
+
+    </script>
+    <form name="miformulario">
+<h1>Bienvenido</h1>
+Nombre: <input type="text" name="nombre" onfocus="colorear(this, 'yellow')" onblur="nomascolorquenomegustaelamarillo(this)" />
+<br />Observaciones: <input name="mensaje" type="textarea" size="20"onfocus="colorear(this , 'red')" onblur="nomascolorquenomegustaelamarillo(this)"/>
+</form>
+</body>
+</html>

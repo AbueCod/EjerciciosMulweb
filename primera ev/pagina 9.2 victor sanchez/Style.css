@@ -1,0 +1,37 @@
+body, p, div{
+    text-align: justify;
+    background-color: rgb(144, 186, 202);
+    color: blue;
+    font-style: italic;
+    width: 100%;
+}
+.nombres{
+    color: green;
+
+}
+.nombres2{  
+    color: rgb(48, 127, 247);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.verde{
+    color: rgb(128, 0, 0);
+}
+
+h1{  
+    color: brown;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: cyan;
+    border: auto;
+    border-color: blue;
+    border: solid;
+    }
+.container{
+    display: flex;  /* Ponerselo al padre el div de todo*/
+
+}
+.hijo{
+    padding: 5px; /* Ponerselo al hijo mini divs*/
+}
+
+      

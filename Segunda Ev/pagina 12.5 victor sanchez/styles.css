@@ -1,0 +1,86 @@
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    text-align: center;
+    color: darkblue;
+    font-family: Arial, Helvetica, sans-serif ;
+    font-style: italic;
+}
+
+body{
+    background-color: lightblue;
+}
+
+fieldset{
+    background-color: rgb(249, 252, 229);
+}
+
+legend{
+    font-weight: bold;
+    color: blue;
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+option{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.amarillo{
+    background-color: rgb(245, 245, 81);
+}
+
+.principal{
+    display: flex;
+}
+
+.izquierdo{
+    flex: 1;
+}
+
+.derecho{
+    flex: 9;
+}
+
+.titulo{
+    color: darkblue;
+}
+
+.deportes{
+    height: 175px;
+}
+
+.uno{
+    position: absolute;
+    margin-left: 30px;
+    left: 0%;
+    padding: 10px;
+}
+
+.dos{
+    position: absolute;
+    left: 33%;
+    border: 2px solid rgb(39, 47, 49);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.tres{
+    position: absolute;
+    left: 66%;
+    border: 2px solid rgb(43, 53, 56);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.botones{
+    text-align: center;
+    position: relative;
+}

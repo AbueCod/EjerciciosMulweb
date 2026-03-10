@@ -1,0 +1,54 @@
+legend {
+
+    
+    opacity: 50%;
+  
+}
+
+.legend{
+    position: relative;
+}
+
+h1 {
+ color: blue;
+    margin-bottom: 5%;
+}
+
+.coso {
+    position: relative;
+    left: 30%
+}
+
+.flota {
+    
+    position: absolute;
+    left: 5%;
+}
+
+.flota1 {
+    left: 33%;    
+    position: absolute;
+    
+
+}
+
+.flotadoor{
+    left: 66%;    
+  
+    border-radius: 10%;
+    width:16%;
+    position: relative;
+}
+
+.letrita {
+    font-style: italic;
+}
+
+.labutonera {
+    text-align: center;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
